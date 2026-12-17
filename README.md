@@ -4,7 +4,7 @@
 
 The model is the brain. The harness is the work: context from every system the workflow touches, steps with set roles, code that decides what is allowed, a record of everything, and tests that run before production does.
 
-Forward Deployed AI Engineer, Detroit. Open to contract and full-time roles.
+Forward Deployed AI Engineer, Detroit.
 
 ## Selected work
 
@@ -17,7 +17,7 @@ Forward Deployed AI Engineer, Detroit. Open to contract and full-time roles.
 **[voice-ci](https://github.com/erickcxc/voice-ci)**: AI callers phone a voice agent before a change ships. The deploy fails if a call leaves the wrong record behind.
 *The hard part:* grading a call on what it changed, the booking and the database record, not on how it sounded.
 
-## Open source
+## Contributions
 
 I contribute to open-source AI tooling. Merged after maintainer review:
 
