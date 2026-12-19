@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Erick Paniagua. I build and run AI agents in production. Animated: an AI employee works behind a wall; spam and a jailbreak bounce off, and each reply passes QC agents and the owner's Send tap before it reaches the customer." src="assets/banner-light.svg" width="100%">
+  <img alt="AI by Erick. Animated: an AI employee works behind a wall; spam and a jailbreak bounce off, and each reply passes QC agents and the owner's Send tap before it reaches the customer." src="assets/banner-light.svg" width="100%">
 </picture>
 
 ### I build the harness that makes AI agents production-ready.
